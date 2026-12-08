@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head><meta name="robots" content="noindex"><script>
+(function(){var B='/mimar-business-front';
+// adresses construites en JavaScript : on les replace sous le dossier du site
+function fix(u){return u&&u[0]==='/'&&u[1]!=='/'&&u!==B&&u.indexOf(B+'/')!==0?B+u:u;}
+function node(n){if(n.nodeType!==1)return;['src','poster'].forEach(function(k){var v=n.getAttribute(k),f=fix(v);if(v&&f!==v)n.setAttribute(k,f);});
+var s=n.getAttribute('srcset');if(s){var f=s.split(',').map(function(x){return fix(x.trim())}).join(', ');if(f!==s.trim())n.setAttribute('srcset',f);}
+var c=n.getAttribute('style');if(c&&c.indexOf('url(')>-1){var g=c.replace(/url\((["']?)(\/[^)"']*)/g,function(m,q,u){return 'url('+q+fix(u)});if(g!==c)n.setAttribute('style',g);}}
+new MutationObserver(function(l){l.forEach(function(m){if(m.type==='attributes')node(m.target);else m.addedNodes.forEach(function(n){node(n);if(n.querySelectorAll)n.querySelectorAll('[src],[srcset],[style],[poster]').forEach(node);});});})
+.observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['src','srcset','style','poster']});
+addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||a.target==='_blank'||e.ctrlKey||e.metaKey)return;
+var h=a.getAttribute('href');if(!h||h[0]!=='/'||h[1]==='/')return;e.preventDefault();e.stopImmediatePropagation();
+location.href=(h===B||h.indexOf(B+'/')===0)?h:B+h;},true);
+addEventListener('submit',function(e){e.preventDefault();e.stopImmediatePropagation();alert('Version de démonstration : ce formulaire n\u2019envoie rien.');},true);
+})();
+</script>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>Électroménager — Mimar Business</title>
+                    <meta name="description" content="Électroménager chez Mimar Business : prix en FCFA et disponibilité en magasin.">
+                            <meta name="robots" content="noindex, follow">
+                
+                
+                    <link rel="canonical" href="/mimar-business-front/boutique/electromenager">
+        
+        <meta property="og:type" content="website">
+        <meta property="og:locale" content="fr_CI">
+        <meta property="og:site_name" content="Mimar Business">
+        <meta property="og:title" content="Électroménager — Mimar Business">
+                    <meta property="og:description" content="Électroménager chez Mimar Business : prix en FCFA et disponibilité en magasin.">
+                            <meta property="og:url" content="/mimar-business-front/boutique/electromenager">
+                <meta property="og:image" content="/mimar-business-front/images/brand/logo-512.png">
+
+        <meta name="theme-color" content="#ffffff">
+        <link rel="icon" href="/mimar-business-front/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/mimar-business-front/images/brand/icone-192.png">
+<link rel="apple-touch-icon" href="/mimar-business-front/images/brand/icone-180.png">
+
+        <link rel="preload" href="/mimar-business-front/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/mimar-business-front/fonts/playfair-600.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+    @font-face {
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: swap;
+        src: url('/mimar-business-front/fonts/inter.woff2') format('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    @font-face {
+        font-family: 'Playfair Display';
+        font-style: normal;
+        font-weight: 400 600;
+        font-display: swap;
+        src: url('/mimar-business-front/fonts/playfair-600.woff2') format('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    @font-face {
+        font-family: 'Playfair Display';
+        font-style: normal;
+        font-weight: 700 900;
+        font-display: swap;
+        src: url('/mimar-business-front/fonts/playfair-700.woff2') format('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    /* Polices de repli aux dimensions proches : peu de saut de page au chargement. */
+    @font-face {
+        font-family: 'Inter Repli';
+        src: local('Arial');
+        size-adjust: 107%;
+        ascent-override: 90%;
+        descent-override: 22.4%;
+        line-gap-override: 0%;
+    }
+
+    @font-face {
+        font-family: 'Playfair Repli';
+        src: local('Georgia');
+        size-adjust: 106%;
+        ascent-override: 102%;
+        descent-override: 23.7%;
+        line-gap-override: 0%;
+    }
+</style>
+
+        <link rel="preload" as="style" href="/mimar-business-front/build/assets/public-BqLyp9Gu.css" nonce="sPBGqJg7gwWlwr3ZHcPceATwJNuIAQwn2ajLJgES" /><link rel="modulepreload" as="script" href="/mimar-business-front/build/assets/public-BPhlEd6S.js" nonce="sPBGqJg7gwWlwr3ZHcPceATwJNuIAQwn2ajLJgES" /><link rel="stylesheet" href="/mimar-business-front/build/assets/public-BqLyp9Gu.css" nonce="sPBGqJg7gwWlwr3ZHcPceATwJNuIAQwn2ajLJgES" /><script type="module" src="/mimar-business-front/build/assets/public-BPhlEd6S.js" nonce="sPBGqJg7gwWlwr3ZHcPceATwJNuIAQwn2ajLJgES"></script>            <script nonce="sPBGqJg7gwWlwr3ZHcPceATwJNuIAQwn2ajLJgES" id="browser-logger-active">
+(function() {
+    const ENDPOINT = '/mimar-business-front/_boost/browser-logs';
+    const logQueue = [];
+    let flushTimeout = null;
+    const captureTypes = ["error","warning","info","log","debug","table"];
+
+    console.log('🔍 Browser logger active (MCP server detected). Posting to: ' + ENDPOINT);
+
+    // Store original console methods
+    const originalConsole = {
+        log: console.log,
+        debug: console.debug,
+        info: console.info,
+        error: console.error,
+        warn: console.warn,
+        table: console.table
+    };
+
+    // Walk own enumerable keys so JSON.stringify cannot auto-invoke a proxy fake toJSON (e.g. Livewire's `$wire`) and fire a real request.
+    function toSafeValue(value, seen) {
+        if (value === null || typeof value !== 'object') {
+            return value;
+        }
+        if (value instanceof Error) {
+            return { name: value.name, message: value.message, stack: value.stack };
+        }
+        // Date has no own enumerable keys, so the walk below would collapse it to {}.
+        if (value instanceof Date) {
+            return value.toISOString();
+        }
+        if (seen.has(value)) {
+            return '[Circular]';
+        }
+        seen.add(value);
+        if (Array.isArray(value)) {
+            return value.map((item) => toSafeValue(item, seen));
+        }
+        const plain = {};
+        for (const key of Object.keys(value)) {
+            if (key === 'toJSON') continue;
+            try {
+                plain[key] = toSafeValue(value[key], seen);
+            } catch (e) {
+                plain[key] = '[Unreadable]';
+            }
+        }
+        return plain;
+    }
+
+    // Helper to safely stringify values
+    function safeStringify(obj) {
+        return JSON.stringify(toSafeValue(obj, new WeakSet()));
+    }
+
+    // Normalize log type for consistency (e.g., 'warn' to 'warning')
+    function normalizeType(type) {
+        return type === 'warn' ? 'warning' : type;
+    }
+
+    // Determine if a log type should be captured based on configured levels
+    function shouldCapture(type) {
+        return captureTypes.includes(normalizeType(type));
+    }
+
+    // Batch and send logs
+    function flushLogs() {
+        if (logQueue.length === 0) return;
+
+        const batch = logQueue.splice(0, logQueue.length);
+
+        fetch(ENDPOINT, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'X-Requested-With': 'XMLHttpRequest'
+            },
+            body: JSON.stringify({ logs: batch })
+        }).catch(err => {
+            // Silently fail to avoid infinite loops
+            originalConsole.error('Failed to send logs:', err);
+        });
+    }
+
+    // Debounced flush (100ms)
+    function scheduleFlush() {
+        if (flushTimeout) clearTimeout(flushTimeout);
+        flushTimeout = setTimeout(flushLogs, 100);
+    }
+
+    // Intercept console methods
+    ['log', 'debug', 'info', 'error', 'warn', 'table'].forEach(method => {
+        console[method] = function(...args) {
+            // Call original method
+            originalConsole[method].apply(console, args);
+
+            // Capture log data
+            try {
+                if (!shouldCapture(method)) {
+                    return;
+                }
+
+                logQueue.push({
+                    type: method,
+                    timestamp: new Date().toISOString(),
+                    data: args.map(arg => {
+                        try {
+                            return typeof arg === 'object' ? JSON.parse(safeStringify(arg)) : arg;
+                        } catch (e) {
+                            return String(arg);
+                        }
+                    }),
+                    url: window.location.href,
+                    userAgent: navigator.userAgent
+                });
+
+                scheduleFlush();
+            } catch (e) {
+                // Fail silently
+            }
+        };
+    });
+
+    // Global error handlers for uncaught errors
+    const originalOnError = window.onerror;
+    window.onerror = function boostErrorHandler(errorMsg, url, lineNumber, colNumber, error) {
+        try {
+            if (shouldCapture('error')) {
+                logQueue.push({
+                    type: 'uncaught_error',
+                    timestamp: new Date().toISOString(),
+                    data: [{
+                        message: errorMsg,
+                        filename: url,
+                        lineno: lineNumber,
+                        colno: colNumber,
+                        error: error ? {
+                            name: error.name,
+                            message: error.message,
+                            stack: error.stack
+                        } : null
+                    }],
+                    url: window.location.href,
+                    userAgent: navigator.userAgent
+                });
+
+                scheduleFlush();
+            }
+
+        } catch (e) {
+            // Fail silently
+        }
+
+        // Call original handler if it exists
+        if (originalOnError && typeof originalOnError === 'function') {
+            return originalOnError(errorMsg, url, lineNumber, colNumber, error);
+        }
+
+        // Let the error continue to propagate
+        return false;
+    }
+    window.addEventListener('error', (event) => {
+        try {
+            if (!shouldCapture('error')) {
+                return false;
+            }
+
+            logQueue.push({
+                type: 'window_error',
+                timestamp: new Date().toISOString(),
+                data: [{
+                    message: event.message,
+                    filename: event.filename,
+                    lineno: event.lineno,
+                    colno: event.colno,
+                    error: event.error ? {
+                        name: event.error.name,
+                        message: event.error.message,
+                        stack: event.error.stack
+                    } : null
+                }],
+                url: window.location.href,
+                userAgent: navigator.userAgent
+            });
+
+            scheduleFlush();
+        } catch (e) {
+            // Fail silently
+        }
+
+        // Let the error continue to propagate
+        return false;
+    });
+    window.addEventListener('unhandledrejection', (event) => {
+        try {
+            if (!shouldCapture('error')) {
+                return false;
+            }
+
+            logQueue.push({
+                type: 'error',
+                timestamp: new Date().toISOString(),
+                data: [{
+                    message: 'Unhandled Promise Rejection',
+                    reason: toSafeValue(event.reason, new WeakSet())
+                }],
+                url: window.location.href,
+                userAgent: navigator.userAgent
+            });
+
+            scheduleFlush();
+        } catch (e) {
+            // Fail silently
+        }
+
+        // Let the rejection continue to propagate
+        return false;
+    });
+
+    // Flush on page unload
+    window.addEventListener('beforeunload', () => {
+        if (logQueue.length > 0) {
+            navigator.sendBeacon(ENDPOINT, JSON.stringify({ logs: logQueue }));
+        }
+    });
+})();
+</script>
+</head>
+    <body class="flex min-h-screen flex-col bg-fond font-sans leading-relaxed text-corps antialiased">
+        <a href="#contenu" class="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-50 focus:bg-or focus:px-4 focus:py-3 focus:font-semibold focus:text-noir">Aller au contenu</a>
+
+        
+        <div class="flex items-center border-b border-trait bg-pierre print:hidden">
+    <input id="bandeau-arret" type="checkbox" class="peer sr-only">
+    <div class="min-w-0 flex-1 overflow-hidden py-2 peer-checked:[&_.defile]:[animation-play-state:paused] [&:hover_.defile]:[animation-play-state:paused]">
+        <div class="defile flex w-max whitespace-nowrap motion-reduce:w-full motion-reduce:flex-wrap motion-reduce:justify-center motion-reduce:whitespace-normal">
+                            <ul class="flex shrink-0 items-center motion-reduce:flex-wrap motion-reduce:justify-center " >
+                                            <li class="flex items-center text-[11px] font-semibold uppercase tracking-[0.12em] text-noir" >
+                            <span class="px-6 sm:px-10">Code promo BIENVENUE10 : -10 %</span><span class="text-or-fonce" aria-hidden="true">◆</span>
+                        </li>
+                                            <li class="flex items-center text-[11px] font-semibold uppercase tracking-[0.12em] text-noir" >
+                            <span class="px-6 sm:px-10">Retrait en magasin</span><span class="text-or-fonce" aria-hidden="true">◆</span>
+                        </li>
+                                            <li class="flex items-center text-[11px] font-semibold uppercase tracking-[0.12em] text-noir" >
+                            <span class="px-6 sm:px-10">Livraison à domicile</span><span class="text-or-fonce" aria-hidden="true">◆</span>
+                        </li>
+                                            <li class="flex items-center text-[11px] font-semibold uppercase tracking-[0.12em] text-noir" >
+                            <span class="px-6 sm:px-10">Paiement à la livraison</span><span class="text-or-fonce" aria-hidden="true">◆</span>
+                        </li>
+                                            <li class="flex items-center text-[11px] font-semibold uppercase tracking-[0.12em] text-noir" >
+                            <span class="px-6 sm:px-10">Une équipe à votre écoute</span><span class="text-or-fonce" aria-hidden="true">◆</span>
+                        </li>
+                                            <li class="flex items-center text-[11px] font-semibold uppercase tracking-[0.12em] text-noir"  aria-hidden="true" >
+                            <span class="px-6 sm:px-10">Code promo BIENVENUE10 : -10 %</span><span class="text-or-fonce" aria-hidden="true">◆</span>
+                        </li>
+                                            <li class="flex items-center text-[11px] font-semibold uppercase tracking-[0.12em] text-noir"  aria-hidden="true" >
+                            <span class="px-6 sm:px-10">Retrait en magasin</span><span class="text-or-fonce" aria-hidden="true">◆</span>
+                        </li>
+                                            <li class="flex items-center text-[11px] font-semibold uppercase tracking-[0.12em] text-noir"  aria-hidden="true" >
+                            <span class="px-6 sm:px-10">Livraison à domicile</span><span class="text-or-fonce" aria-hidden="true">◆</span>
+                        </li>
+                                            <li class="flex items-center text-[11px] font-semibold uppercase tracking-[0.12em] text-noir"  aria-hidden="true" >
+                            <span class="px-6 sm:px-10">Paiement à la livraison</span><span class="text-or-fonce" aria-hidden="true">◆</span>
+                        </li>
+                                            <li class="flex items-center text-[11px] font-semibold uppercase tracking-[0.12em] text-noir"  aria-hidden="true" >
+                            <span class="px-6 sm:px-10">Une équipe à votre écoute</span><span class="text-or-fonce" aria-hidden="true">◆</span>
+                        </li>
+                                    </ul>
+                            <ul class="flex shrink-0 items-center motion-reduce:flex-wrap motion-reduce:justify-center motion-reduce:hidden"  aria-hidden="true" >
+                                            <li class="flex items-center text-[11px] font-semibold uppercase tracking-[0.12em] text-noir" >
+                            <span class="px-6 sm:px-10">Code promo BIENVENUE10 : -10 %</span><span class="text-or-fonce" aria-hidden="true">◆</span>
+                        </li>
+                                            <li class="flex items-center text-[11px] font-semibold uppercase tracking-[0.12em] text-noir" >
+                            <span class="px-6 sm:px-10">Retrait en magasin</span><span class="text-or-fonce" aria-hidden="true">◆</span>
+                        </li>
+                                            <li class="flex items-center text-[11px] font-semibold uppercase tracking-[0.12em] text-noir" >
+                            <span class="px-6 sm:px-10">Livraison à domicile</span><span class="text-or-fonce" aria-hidden="true">◆</span>
+                        </li>
+                                            <li class="flex items-center text-[11px] font-semibold uppercase tracking-[0.12em] text-noir" >
+                            <span class="px-6 sm:px-10">Paiement à la livraison</span><span class="text-or-fonce" aria-hidden="true">◆</span>
+                        </li>
+                                            <li class="flex items-center text-[11px] font-semibold uppercase tracking-[0.12em] text-noir" >
+                            <span class="px-6 sm:px-10">Une équipe à votre écoute</span><span class="text-or-fonce" aria-hidden="true">◆</span>
+                        </li>
+                                            <li class="flex items-center text-[11px] font-semibold uppercase tracking-[0.12em] text-noir"  aria-hidden="true" >
+                            <span class="px-6 sm:px-10">Code promo BIENVENUE10 : -10 %</span><span class="text-or-fonce" aria-hidden="true">◆</span>
+                        </li>
+                                            <li class="flex items-center text-[11px] font-semibold uppercase tracking-[0.12em] text-noir"  aria-hidden="true" >
+                            <span class="px-6 sm:px-10">Retrait en magasin</span><span class="text-or-fonce" aria-hidden="true">◆</span>
+                        </li>
+                                            <li class="flex items-center text-[11px] font-semibold uppercase tracking-[0.12em] text-noir"  aria-hidden="true" >
+                            <span class="px-6 sm:px-10">Livraison à domicile</span><span class="text-or-fonce" aria-hidden="true">◆</span>
+                        </li>
+                                            <li class="flex items-center text-[11px] font-semibold uppercase tracking-[0.12em] text-noir"  aria-hidden="true" >
+                            <span class="px-6 sm:px-10">Paiement à la livraison</span><span class="text-or-fonce" aria-hidden="true">◆</span>
+                        </li>
+                                            <li class="flex items-center text-[11px] font-semibold uppercase tracking-[0.12em] text-noir"  aria-hidden="true" >
+                            <span class="px-6 sm:px-10">Une équipe à votre écoute</span><span class="text-or-fonce" aria-hidden="true">◆</span>
+                        </li>
+                                    </ul>
+                    </div>
+    </div>
+    <label for="bandeau-arret" class="flex size-9 shrink-0 cursor-pointer items-center justify-center text-xs font-bold motion-reduce:hidden peer-focus-visible:outline-3 peer-focus-visible:outline-noir">
+        <span aria-hidden="true">❚❚</span><span class="sr-only">Arrêter ou reprendre le défilement des annonces</span>
+    </label>
+</div>
+
+        <header data-header class="sticky top-0 z-40 bg-blanc text-noir transition-shadow data-scrolled:shadow-md">
+    <div class="contenu">
+        <div class="flex h-16 items-center gap-2 md:h-20 md:gap-6">
+            <a href="/mimar-business-front" class="mr-auto flex min-h-11 min-w-0 shrink-0 items-center gap-2.5 md:mr-0">
+                <img src="/mimar-business-front/images/brand/monogramme-96.webp" alt="" width="48" height="48" class="size-10 shrink-0 rounded-full border-2 border-or bg-blanc p-0.5 md:size-12">
+                <span class="whitespace-nowrap font-titre text-base font-bold leading-tight tracking-tight max-[379px]:sr-only sm:text-xl md:text-2xl">Mimar Business</span>
+            </a>
+
+            <form action="/mimar-business-front/boutique" method="get" role="search" aria-label="Chercher un article" class="mx-auto hidden w-full max-w-xl md:flex lg:ml-6">
+                <label for="recherche-site" class="sr-only">Nom de l’article cherché</label>
+                <input id="recherche-site" name="q" type="search" value="" maxlength="80" placeholder="Que cherchez-vous ? Riz, mixeur, cartable…" class="min-h-12 min-w-0 flex-1 rounded-l-full border-2 border-r-0 border-or bg-fond px-5">
+                <button type="submit" class="inline-flex min-h-12 items-center gap-2 rounded-r-full bg-or px-6 font-semibold transition-colors hover:bg-or-soutenu"><svg class="size-6 shrink-0 size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm5-2 4.5 4.5" /> </svg>
+<span class="max-lg:sr-only">Rechercher</span></button>
+            </form>
+
+            <div class="flex shrink-0 items-center gap-1">
+                <a href="/mimar-business-front/mon-compte" class="relative inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center gap-2 rounded-full transition-colors hover:bg-or-pale lg:px-4">
+                    <svg class="size-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 8a7 7 0 0 1 14 0" /> </svg>
+                    <span class="text-sm font-semibold max-lg:sr-only">Mon compte</span>
+                </a>
+
+                <a href="/mimar-business-front/panier" class="relative inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center gap-2 rounded-full transition-colors hover:bg-or-pale lg:px-4 lg:bg-or-pale" data-cart-open>
+                    <span class="relative">
+                        <svg class="size-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path d="M5 8h14l-1 12H6L5 8Zm4 0V7a3 3 0 0 1 6 0v1" /> </svg>
+                        <span data-cart-count class="absolute -right-2.5 -top-2 flex h-5 min-w-5 items-center justify-center rounded-full bg-erreur px-1 text-[11px] font-bold leading-none text-blanc hidden" aria-hidden="true">0</span>
+                    </span>
+                    <span class="text-sm font-semibold max-lg:hidden" aria-hidden="true">Panier</span>
+                    <span class="sr-only" data-cart-label>Panier, 0 article</span>
+                </a>
+
+                <details class="group lg:hidden" data-menu>
+                    <summary class="relative inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center gap-2 rounded-full transition-colors hover:bg-or-pale lg:px-4">
+                        <svg class="size-6 shrink-0 group-open:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path d="M3 6h18M3 12h18M3 18h18" /> </svg>
+                        <svg class="size-6 shrink-0 hidden group-open:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path d="M6 6l12 12M18 6 6 18" /> </svg>
+                        <span class="sr-only">Menu</span>
+                    </summary>
+                    <nav aria-label="Menu principal" class="absolute inset-x-0 top-full max-h-[calc(100dvh-9rem)] overflow-y-auto border-t border-trait bg-blanc shadow-lg">
+                        <ul class="contenu flex flex-col gap-1 py-4">
+                                                            <li><a href="/mimar-business-front/boutique"  class="flex min-h-12 items-center rounded-xl px-3 font-semibold hover:bg-or-pale aria-[current=page]:bg-or">Boutique</a></li>
+                                                            <li><a href="/mimar-business-front/services"  class="flex min-h-12 items-center rounded-xl px-3 font-semibold hover:bg-or-pale aria-[current=page]:bg-or">Services</a></li>
+                                                            <li><a href="/mimar-business-front/a-propos"  class="flex min-h-12 items-center rounded-xl px-3 font-semibold hover:bg-or-pale aria-[current=page]:bg-or">À propos</a></li>
+                                                            <li><a href="/mimar-business-front/contact"  class="flex min-h-12 items-center rounded-xl px-3 font-semibold hover:bg-or-pale aria-[current=page]:bg-or">Contact</a></li>
+                                                        <li><a href="/mimar-business-front/boutique?promo=1" class="flex min-h-12 items-center rounded-xl px-3 font-semibold text-erreur hover:bg-or-pale">Promotions</a></li>
+                        </ul>
+                                                    <div class="contenu border-t border-trait py-4">
+                                <p class="surtitre">Rayons</p>
+                                <ul class="mt-2 grid grid-cols-2 gap-2">
+                                                                            <li><a href="/mimar-business-front/boutique/alimentation-et-epicerie" class="flex h-full min-h-11 items-center rounded-xl bg-fond px-3 py-2 text-sm leading-snug wrap-anywhere">Alimentation et épicerie</a></li>
+                                                                            <li><a href="/mimar-business-front/boutique/electromenager" class="flex h-full min-h-11 items-center rounded-xl bg-fond px-3 py-2 text-sm leading-snug wrap-anywhere">Électroménager</a></li>
+                                                                            <li><a href="/mimar-business-front/boutique/cuisine-et-vaisselle" class="flex h-full min-h-11 items-center rounded-xl bg-fond px-3 py-2 text-sm leading-snug wrap-anywhere">Cuisine et vaisselle</a></li>
+                                                                            <li><a href="/mimar-business-front/boutique/maison-et-decoration" class="flex h-full min-h-11 items-center rounded-xl bg-fond px-3 py-2 text-sm leading-snug wrap-anywhere">Maison et décoration</a></li>
+                                                                            <li><a href="/mimar-business-front/boutique/hygiene-et-beaute" class="flex h-full min-h-11 items-center rounded-xl bg-fond px-3 py-2 text-sm leading-snug wrap-anywhere">Hygiène et beauté</a></li>
+                                                                            <li><a href="/mimar-business-front/boutique/papeterie" class="flex h-full min-h-11 items-center rounded-xl bg-fond px-3 py-2 text-sm leading-snug wrap-anywhere">Papeterie</a></li>
+                                                                            <li><a href="/mimar-business-front/boutique/jouets" class="flex h-full min-h-11 items-center rounded-xl bg-fond px-3 py-2 text-sm leading-snug wrap-anywhere">Jouets</a></li>
+                                                                            <li><a href="/mimar-business-front/boutique/accessoires-pour-telephone" class="flex h-full min-h-11 items-center rounded-xl bg-fond px-3 py-2 text-sm leading-snug wrap-anywhere">Accessoires pour téléphone</a></li>
+                                                                    </ul>
+                            </div>
+                                                <div class="contenu flex flex-col gap-2 pb-4 sm:flex-row">
+                            <a href="tel:+2250797413357" class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border-2 px-6 py-2 text-center text-sm font-semibold transition duration-200 sm:text-base border-or bg-blanc text-noir hover:bg-or-pale sm:flex-1"><svg class="size-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" /> </svg>
+Appeler le +225 07 97 41 33 57</a>
+                            <a href="https://wa.me/2250797413357?text=Bonjour%20Mimar%20Business%2C%20j%E2%80%99ai%20une%20question." class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border-2 px-6 py-2 text-center text-sm font-semibold transition duration-200 sm:text-base border-whatsapp bg-whatsapp text-noir hover:-translate-y-0.5 hover:shadow-lg sm:flex-1" target="_blank" rel="noopener"><svg class="size-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path fill="currentColor" stroke="none" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.96L2 22l5.17-1.5A9.96 9.96 0 1 0 12.04 2Zm0 18.2a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.07.9.92-2.99-.2-.31a8.24 8.24 0 1 1 6.83 3.72Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23a7.4 7.4 0 0 1-1.38-1.71c-.14-.25-.01-.38.11-.5.11-.12.25-.29.37-.44.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.07-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.47a.9.9 0 0 0-.66.31c-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.13.17 1.75 2.67 4.24 3.75.59.25 1.05.4 1.41.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.2-.58.2-1.08.14-1.18-.06-.11-.22-.17-.47-.29Z" /> </svg>
+Écrire sur WhatsApp</a>
+                        </div>
+                    </nav>
+                </details>
+            </div>
+        </div>
+
+        <form action="/mimar-business-front/boutique" method="get" role="search" aria-label="Chercher un article" class="flex pb-3 md:hidden">
+            <label for="recherche-mobile" class="sr-only">Nom de l’article cherché</label>
+            <input id="recherche-mobile" name="q" type="search" value="" maxlength="80" placeholder="Que cherchez-vous ?" class="min-h-11 min-w-0 flex-1 rounded-l-full border-2 border-r-0 border-or bg-fond px-4">
+            <button type="submit" class="inline-flex min-h-11 items-center rounded-r-full bg-or px-4"><svg class="size-6 shrink-0 size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm5-2 4.5 4.5" /> </svg>
+<span class="sr-only">Rechercher</span></button>
+        </form>
+    </div>
+
+    
+    <div class="hidden border-y border-trait bg-pierre lg:block">
+        <div class="contenu flex items-center justify-between gap-6">
+            <nav aria-label="Rayons de la boutique" class="min-w-0">
+                <ul class="flex overflow-x-auto [scrollbar-width:none]">
+                    <li><a href="/mimar-business-front/boutique"  class="flex h-12 items-center whitespace-nowrap border-b-3 px-3 text-sm transition-colors font-bold border-transparent hover:border-or">Tous les articles</a></li>
+                    <li><a href="/mimar-business-front/boutique?promo=1"  class="flex h-12 items-center whitespace-nowrap border-b-3 px-3 text-sm transition-colors font-bold text-erreur border-transparent hover:border-erreur/50">Promotions</a></li>
+                                            <li class=""><a href="/mimar-business-front/boutique/alimentation-et-epicerie"  class="flex h-12 items-center whitespace-nowrap border-b-3 px-3 text-sm transition-colors font-medium border-transparent hover:border-or">Alimentation et épicerie</a></li>
+                                            <li class=""><a href="/mimar-business-front/boutique/electromenager"  aria-current="page"  class="flex h-12 items-center whitespace-nowrap border-b-3 px-3 text-sm transition-colors font-medium border-or font-bold">Électroménager</a></li>
+                                            <li class="hidden xl:block"><a href="/mimar-business-front/boutique/cuisine-et-vaisselle"  class="flex h-12 items-center whitespace-nowrap border-b-3 px-3 text-sm transition-colors font-medium border-transparent hover:border-or">Cuisine et vaisselle</a></li>
+                                            <li class="hidden xl:block"><a href="/mimar-business-front/boutique/maison-et-decoration"  class="flex h-12 items-center whitespace-nowrap border-b-3 px-3 text-sm transition-colors font-medium border-transparent hover:border-or">Maison et décoration</a></li>
+                                            <li class="hidden"><a href="/mimar-business-front/boutique/hygiene-et-beaute"  class="flex h-12 items-center whitespace-nowrap border-b-3 px-3 text-sm transition-colors font-medium border-transparent hover:border-or">Hygiène et beauté</a></li>
+                                            <li class="hidden"><a href="/mimar-business-front/boutique/papeterie"  class="flex h-12 items-center whitespace-nowrap border-b-3 px-3 text-sm transition-colors font-medium border-transparent hover:border-or">Papeterie</a></li>
+                                            <li class="hidden"><a href="/mimar-business-front/boutique/jouets"  class="flex h-12 items-center whitespace-nowrap border-b-3 px-3 text-sm transition-colors font-medium border-transparent hover:border-or">Jouets</a></li>
+                                            <li class="hidden"><a href="/mimar-business-front/boutique/accessoires-pour-telephone"  class="flex h-12 items-center whitespace-nowrap border-b-3 px-3 text-sm transition-colors font-medium border-transparent hover:border-or">Accessoires pour téléphone</a></li>
+                                    </ul>
+            </nav>
+            <nav aria-label="Menu principal" class="shrink-0 border-l border-bordure/40 pl-3">
+                <ul class="flex">
+                                            <li><a href="/mimar-business-front/services"  class="flex h-12 items-center whitespace-nowrap border-b-3 px-3 text-sm transition-colors font-semibold border-transparent hover:border-or">Services</a></li>
+                                            <li><a href="/mimar-business-front/a-propos"  class="flex h-12 items-center whitespace-nowrap border-b-3 px-3 text-sm transition-colors font-semibold border-transparent hover:border-or">À propos</a></li>
+                                            <li><a href="/mimar-business-front/contact"  class="flex h-12 items-center whitespace-nowrap border-b-3 px-3 text-sm transition-colors font-semibold border-transparent hover:border-or">Contact</a></li>
+                                    </ul>
+            </nav>
+        </div>
+    </div>
+</header>
+
+        <main id="contenu" tabindex="-1" class="min-h-[80svh] flex-1 scroll-mt-24 has-[>[data-contact-band]]:min-h-0">
+                            <header class="relative overflow-hidden border-b border-trait bg-linear-to-br from-pierre via-fond to-fond">
+    <span class="pointer-events-none absolute -right-24 -top-36 size-96 rounded-full bg-or/20 blur-3xl" aria-hidden="true"></span>
+    <span class="absolute inset-x-0 bottom-0 h-1 bg-linear-to-r from-or via-or/40 to-transparent" aria-hidden="true"></span>
+    <div class="contenu relative flex items-center gap-10 py-10 md:py-14">
+        <div class="min-w-0 flex-1">
+            <h1 class="titre-affiche font-bold wrap-anywhere">Électroménager</h1>
+                            <p class="mt-3 max-w-xl text-base text-noir md:text-lg">Prix en FCFA et disponibilité dans nos magasins.</p>
+                                </div>
+            </div>
+</header>
+    <nav aria-label="Fil d’Ariane" class="contenu pt-4 text-sm text-ardoise">
+    <ol class="flex flex-wrap items-center gap-x-2">
+                    
+            <li class="flex items-center gap-2">
+                                    <a href="/mimar-business-front" class="inline-flex min-h-11 min-w-11 items-center underline-offset-4 hover:text-or-fonce hover:underline">Accueil</a>
+                    <span aria-hidden="true" class="">/</span>
+                            </li>
+                    
+            <li class="flex items-center gap-2">
+                                    <a href="/mimar-business-front/boutique" class="inline-flex min-h-11 min-w-11 items-center underline-offset-4 hover:text-or-fonce hover:underline">Boutique</a>
+                    <span aria-hidden="true" class="">/</span>
+                            </li>
+                    
+            <li class="flex items-center gap-2">
+                                    <span aria-current="page" class="inline-flex min-h-11 min-w-0 items-center text-noir wrap-anywhere">Électroménager</span>
+                            </li>
+            </ol>
+</nav>
+
+<script type="application/ld+json" nonce="sPBGqJg7gwWlwr3ZHcPceATwJNuIAQwn2ajLJgES">{"@context":"https:\/\/schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"\/mimar-business-front"},{"@type":"ListItem","position":2,"name":"Boutique","item":"\/mimar-business-front\/boutique"},{"@type":"ListItem","position":3,"name":"Électroménager","item":"\/mimar-business-front\/boutique\/electromenager"}]}</script>
+
+    
+    <form id="filtres" action="/mimar-business-front/boutique/electromenager#articles" method="get" role="search" aria-label="Chercher dans la boutique"></form>
+
+    <div class="contenu grid grid-cols-[minmax(0,1fr)] items-start gap-6 pt-4 lg:grid-cols-[16rem_minmax(0,1fr)] lg:gap-8">
+        <aside aria-label="Rayons et filtres" class="space-y-4 lg:sticky lg:top-44">
+            <nav aria-label="Rayons de la boutique" class="carte p-3">
+                <p class="px-3 py-2 text-sm font-bold text-noir">Rayons</p>
+                <ul class="max-lg:flex max-lg:gap-2 max-lg:overflow-x-auto max-lg:pb-1">
+                    <li class="max-lg:shrink-0"><a href="/mimar-business-front/boutique#articles"  class="flex min-h-11 items-center justify-between gap-2 rounded-xl px-3 text-sm transition-colors max-lg:whitespace-nowrap hover:bg-or-pale">Tous les articles</a></li>
+                    <li class="max-lg:shrink-0"><a href="/mimar-business-front/boutique?promo=1#articles"  class="flex min-h-11 items-center justify-between gap-2 rounded-xl px-3 text-sm transition-colors max-lg:whitespace-nowrap font-semibold text-erreur hover:bg-or-pale">Promotions</a></li>
+                                                                    <li class="max-lg:shrink-0">
+                            <a href="/mimar-business-front/boutique/alimentation-et-epicerie#articles"  class="flex min-h-11 items-center justify-between gap-2 rounded-xl px-3 text-sm transition-colors max-lg:whitespace-nowrap hover:bg-or-pale"><span class="min-w-0 wrap-anywhere">Alimentation et épicerie</span></a>
+                                                    </li>
+                                                                    <li class="max-lg:shrink-0">
+                            <a href="/mimar-business-front/boutique/electromenager#articles"  aria-current="page"  class="flex min-h-11 items-center justify-between gap-2 rounded-xl px-3 text-sm transition-colors max-lg:whitespace-nowrap bg-or font-bold"><span class="min-w-0 wrap-anywhere">Électroménager</span></a>
+                                                    </li>
+                                                                    <li class="max-lg:shrink-0">
+                            <a href="/mimar-business-front/boutique/cuisine-et-vaisselle#articles"  class="flex min-h-11 items-center justify-between gap-2 rounded-xl px-3 text-sm transition-colors max-lg:whitespace-nowrap hover:bg-or-pale"><span class="min-w-0 wrap-anywhere">Cuisine et vaisselle</span></a>
+                                                    </li>
+                                                                    <li class="max-lg:shrink-0">
+                            <a href="/mimar-business-front/boutique/maison-et-decoration#articles"  class="flex min-h-11 items-center justify-between gap-2 rounded-xl px-3 text-sm transition-colors max-lg:whitespace-nowrap hover:bg-or-pale"><span class="min-w-0 wrap-anywhere">Maison et décoration</span></a>
+                                                    </li>
+                                                                    <li class="max-lg:shrink-0">
+                            <a href="/mimar-business-front/boutique/hygiene-et-beaute#articles"  class="flex min-h-11 items-center justify-between gap-2 rounded-xl px-3 text-sm transition-colors max-lg:whitespace-nowrap hover:bg-or-pale"><span class="min-w-0 wrap-anywhere">Hygiène et beauté</span></a>
+                                                    </li>
+                                                                    <li class="max-lg:shrink-0">
+                            <a href="/mimar-business-front/boutique/papeterie#articles"  class="flex min-h-11 items-center justify-between gap-2 rounded-xl px-3 text-sm transition-colors max-lg:whitespace-nowrap hover:bg-or-pale"><span class="min-w-0 wrap-anywhere">Papeterie</span></a>
+                                                    </li>
+                                                                    <li class="max-lg:shrink-0">
+                            <a href="/mimar-business-front/boutique/jouets#articles"  class="flex min-h-11 items-center justify-between gap-2 rounded-xl px-3 text-sm transition-colors max-lg:whitespace-nowrap hover:bg-or-pale"><span class="min-w-0 wrap-anywhere">Jouets</span></a>
+                                                    </li>
+                                                                    <li class="max-lg:shrink-0">
+                            <a href="/mimar-business-front/boutique/accessoires-pour-telephone#articles"  class="flex min-h-11 items-center justify-between gap-2 rounded-xl px-3 text-sm transition-colors max-lg:whitespace-nowrap hover:bg-or-pale"><span class="min-w-0 wrap-anywhere">Accessoires pour téléphone</span></a>
+                                                    </li>
+                                    </ul>
+            </nav>
+
+            <div class="carte p-4">
+                <input id="voir-filtres" type="checkbox" class="peer sr-only" >
+                <label for="voir-filtres" class="flex min-h-11 cursor-pointer items-center justify-between gap-2 text-sm font-bold peer-focus-visible:outline-3 peer-focus-visible:outline-noir lg:pointer-events-none">Filtrer <svg class="size-6 shrink-0 size-4 lg:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path d="m6 9 6 6 6-6" /> </svg>
+</label>
+                <div class="mt-3 hidden space-y-4 peer-checked:block lg:block">
+                    <fieldset>
+                        <legend class="text-sm font-medium">Prix en FCFA</legend>
+                        <div class="mt-1 flex gap-2">
+                            <label class="min-w-0 flex-1"><span class="sr-only">Prix minimum</span><input form="filtres" name="prix_min" type="text" inputmode="numeric" value="" placeholder="De" class="champ"></label>
+                            <label class="min-w-0 flex-1"><span class="sr-only">Prix maximum</span><input form="filtres" name="prix_max" type="text" inputmode="numeric" value="" placeholder="À" class="champ"></label>
+                        </div>
+                    </fieldset>
+                    <div>
+                        <label for="magasin" class="text-sm font-medium">En stock au magasin de</label>
+                        <select form="filtres" id="magasin" name="magasin" class="champ mt-1">
+                            <option value="">Peu importe</option>
+                                                            <option value="abidjan" >Abidjan</option>
+                                                            <option value="bouake" >Bouaké</option>
+                                                            <option value="san-pedro" >San Pedro</option>
+                                                    </select>
+                    </div>
+                    <label class="flex min-h-11 items-center gap-3 text-sm"><input form="filtres" type="checkbox" name="promo" value="1"  class="size-5 accent-noir">En promotion seulement</label>
+                    <label class="flex min-h-11 items-center gap-3 text-sm"><input form="filtres" type="checkbox" name="dispo" value="1"  class="size-5 accent-noir">Disponibles seulement</label>
+                    <button type="submit" class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border-2 px-6 py-2 text-center text-sm font-semibold transition duration-200 sm:text-base border-or bg-or text-noir hover:-translate-y-0.5 hover:border-or-soutenu hover:bg-or-soutenu hover:shadow-lg w-full rounded-full" form="filtres">Appliquer</button>
+                </div>
+            </div>
+        </aside>
+
+        <section id="articles" aria-label="Articles" class="min-w-0 scroll-mt-40">
+            <div class="flex flex-wrap items-center gap-3">
+                <label for="q" class="sr-only">Nom de l’article cherché</label>
+                <input form="filtres" id="q" name="q" type="search" value="" maxlength="80" placeholder="Chercher dans ce rayon…" class="champ min-w-48 flex-1 rounded-full">
+                <label for="tri" class="sr-only">Trier par</label>
+                <select form="filtres" id="tri" name="tri" class="champ w-auto rounded-full max-sm:flex-1">
+                    <option value="">Tri par défaut</option>
+                                            <option value="nouveautes" >Nouveautés</option>
+                                            <option value="prix" >Prix croissant</option>
+                                            <option value="prix-decroissant" >Prix décroissant</option>
+                                            <option value="nom" >Nom, de A à Z</option>
+                                    </select>
+                <button type="submit" class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border-2 px-6 py-2 text-center text-sm font-semibold transition duration-200 sm:text-base border-or bg-or text-noir hover:-translate-y-0.5 hover:border-or-soutenu hover:bg-or-soutenu hover:shadow-lg rounded-full" form="filtres">Rechercher</button>
+            </div>
+
+            <div class="mt-4 flex flex-wrap items-center justify-between gap-2">
+                <p role="status" class="text-sm text-ardoise"><strong class="text-noir">4</strong> articles dans Électroménager</p>
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-4 lg:grid-cols-4 lg:gap-6 mt-4 lg:grid-cols-3 xl:grid-cols-4">
+            <article class="carte group relative flex flex-col overflow-hidden text-noir transition duration-300 hover:-translate-y-1 hover:shadow-lg has-[h2_a:focus-visible,h3_a:focus-visible,h4_a:focus-visible]:outline-3 has-[h2_a:focus-visible,h3_a:focus-visible,h4_a:focus-visible]:outline-noir">
+    <div class="relative aspect-square overflow-hidden bg-blanc">
+        <img src="/mimar-business-front/uploads/products/01m8sgyrkvq382h68cvdm0kemm-765.webp" alt="Ventilateur sur pied"
+         srcset="/mimar-business-front/uploads/products/01m8sgyrkvq382h68cvdm0kemm-400.webp 400w, /mimar-business-front/uploads/products/01m8sgyrkvq382h68cvdm0kemm-765.webp 765w" sizes="(min-width: 1024px) 25vw, 50vw"         width="765" height="1280" decoding="async"
+         fetchpriority="high"         class="size-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+        
+        <p class="absolute left-2 top-2 rounded-full px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider shadow-sm sm:left-3 sm:top-3 sr-only">Disponible</p>
+
+            </div>
+
+    <div class="flex flex-1 flex-col gap-1 p-3 sm:p-4">
+                    <p class="line-clamp-1 text-[11px] font-medium text-ardoise wrap-anywhere">Électroménager</p>
+        
+        <h2 class="line-clamp-2 font-sans text-sm font-semibold leading-snug tracking-normal text-wrap wrap-anywhere md:text-base">
+            
+            <a href="/mimar-business-front/boutique/produit/ventilateur-sur-pied" class="after:absolute after:inset-0 group-hover:text-or-fonce focus-visible:outline-0">Ventilateur sur pied</a>
+        </h2>
+
+        <p class="mt-auto flex flex-wrap items-baseline gap-x-2 pt-2">
+            <span class="text-lg font-extrabold tabular-nums text-noir sm:text-xl">22 000 FCFA</span>
+                    </p>
+
+                                    <form action="/mimar-business-front/panier" method="post" data-cart-form class="relative z-10 mt-2">
+                    <input type="hidden" name="_token" value="tp7dUcu2MHT5YNnV6I4AhfTBcEWX68vaf3cS8Ysm" autocomplete="off">                    <input type="hidden" name="article" value="6">
+                    <input type="hidden" name="quantite" value="1">
+                    <button type="submit" class="flex min-h-11 w-full items-center justify-center gap-2 rounded-full bg-or px-3 text-sm font-bold transition-colors hover:bg-or-soutenu">
+                        <svg class="size-6 shrink-0 size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path d="M5 8h14l-1 12H6L5 8Zm4 0V7a3 3 0 0 1 6 0v1" /> </svg>
+<span class="max-[420px]:hidden">Ajouter au panier</span><span class="min-[421px]:hidden" aria-hidden="true">Ajouter</span><span class="sr-only"> : Ventilateur sur pied</span>
+                    </button>
+                </form>
+                        </div>
+</article>
+            <article class="carte group relative flex flex-col overflow-hidden text-noir transition duration-300 hover:-translate-y-1 hover:shadow-lg has-[h2_a:focus-visible,h3_a:focus-visible,h4_a:focus-visible]:outline-3 has-[h2_a:focus-visible,h3_a:focus-visible,h4_a:focus-visible]:outline-noir">
+    <div class="relative aspect-square overflow-hidden bg-blanc">
+        <img src="/mimar-business-front/uploads/products/01m8sgyrsv7kyka3vvsqxr83aa-800.webp" alt="Fer à repasser à vapeur"
+         srcset="/mimar-business-front/uploads/products/01m8sgyrsv7kyka3vvsqxr83aa-400.webp 400w, /mimar-business-front/uploads/products/01m8sgyrsv7kyka3vvsqxr83aa-800.webp 800w, /mimar-business-front/uploads/products/01m8sgyrsv7kyka3vvsqxr83aa-1280.webp 1280w" sizes="(min-width: 1024px) 25vw, 50vw"         width="1280" height="850" decoding="async"
+         fetchpriority="high"         class="size-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+        
+        <p class="absolute left-2 top-2 rounded-full px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider shadow-sm sm:left-3 sm:top-3 sr-only">Disponible</p>
+
+            </div>
+
+    <div class="flex flex-1 flex-col gap-1 p-3 sm:p-4">
+                    <p class="line-clamp-1 text-[11px] font-medium text-ardoise wrap-anywhere">Électroménager</p>
+        
+        <h2 class="line-clamp-2 font-sans text-sm font-semibold leading-snug tracking-normal text-wrap wrap-anywhere md:text-base">
+            
+            <a href="/mimar-business-front/boutique/produit/fer-a-repasser-a-vapeur" class="after:absolute after:inset-0 group-hover:text-or-fonce focus-visible:outline-0">Fer à repasser à vapeur</a>
+        </h2>
+
+        <p class="mt-auto flex flex-wrap items-baseline gap-x-2 pt-2">
+            <span class="text-lg font-extrabold tabular-nums text-noir sm:text-xl">12 000 FCFA</span>
+                    </p>
+
+                                    <form action="/mimar-business-front/panier" method="post" data-cart-form class="relative z-10 mt-2">
+                    <input type="hidden" name="_token" value="tp7dUcu2MHT5YNnV6I4AhfTBcEWX68vaf3cS8Ysm" autocomplete="off">                    <input type="hidden" name="article" value="7">
+                    <input type="hidden" name="quantite" value="1">
+                    <button type="submit" class="flex min-h-11 w-full items-center justify-center gap-2 rounded-full bg-or px-3 text-sm font-bold transition-colors hover:bg-or-soutenu">
+                        <svg class="size-6 shrink-0 size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path d="M5 8h14l-1 12H6L5 8Zm4 0V7a3 3 0 0 1 6 0v1" /> </svg>
+<span class="max-[420px]:hidden">Ajouter au panier</span><span class="min-[421px]:hidden" aria-hidden="true">Ajouter</span><span class="sr-only"> : Fer à repasser à vapeur</span>
+                    </button>
+                </form>
+                        </div>
+</article>
+            <article class="carte group relative flex flex-col overflow-hidden text-noir transition duration-300 hover:-translate-y-1 hover:shadow-lg has-[h2_a:focus-visible,h3_a:focus-visible,h4_a:focus-visible]:outline-3 has-[h2_a:focus-visible,h3_a:focus-visible,h4_a:focus-visible]:outline-noir">
+    <div class="relative aspect-square overflow-hidden bg-blanc">
+        <img src="/mimar-business-front/uploads/products/01m8sgys0mcp5b99hfdenetwqj-800.webp" alt="Mixeur-blender 1,5 litre"
+         srcset="/mimar-business-front/uploads/products/01m8sgys0mcp5b99hfdenetwqj-400.webp 400w, /mimar-business-front/uploads/products/01m8sgys0mcp5b99hfdenetwqj-800.webp 800w, /mimar-business-front/uploads/products/01m8sgys0mcp5b99hfdenetwqj-963.webp 963w" sizes="(min-width: 1024px) 25vw, 50vw"         width="963" height="1280" decoding="async"
+         loading="lazy"          class="size-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+        
+        <p class="absolute left-2 top-2 rounded-full px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider shadow-sm sm:left-3 sm:top-3 sr-only">Disponible</p>
+
+                    <p class="absolute right-2 top-2 rounded-full bg-erreur px-2.5 py-1 text-xs font-bold text-blanc shadow-sm sm:right-3 sm:top-3">
+                <span class="sr-only">Remise de </span>-12&nbsp;%
+            </p>
+            </div>
+
+    <div class="flex flex-1 flex-col gap-1 p-3 sm:p-4">
+                    <p class="line-clamp-1 text-[11px] font-medium text-ardoise wrap-anywhere">Électroménager</p>
+        
+        <h2 class="line-clamp-2 font-sans text-sm font-semibold leading-snug tracking-normal text-wrap wrap-anywhere md:text-base">
+            
+            <a href="/mimar-business-front/boutique/produit/mixeur-blender-15-litre" class="after:absolute after:inset-0 group-hover:text-or-fonce focus-visible:outline-0">Mixeur-blender 1,5 litre</a>
+        </h2>
+
+        <p class="mt-auto flex flex-wrap items-baseline gap-x-2 pt-2">
+            <span class="text-lg font-extrabold tabular-nums text-noir sm:text-xl">18 500 FCFA</span>
+                            <s class="text-sm text-ardoise"><span class="sr-only">Ancien prix : </span>21 000 FCFA</s>
+                    </p>
+
+                                    <form action="/mimar-business-front/panier" method="post" data-cart-form class="relative z-10 mt-2">
+                    <input type="hidden" name="_token" value="tp7dUcu2MHT5YNnV6I4AhfTBcEWX68vaf3cS8Ysm" autocomplete="off">                    <input type="hidden" name="article" value="8">
+                    <input type="hidden" name="quantite" value="1">
+                    <button type="submit" class="flex min-h-11 w-full items-center justify-center gap-2 rounded-full bg-or px-3 text-sm font-bold transition-colors hover:bg-or-soutenu">
+                        <svg class="size-6 shrink-0 size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path d="M5 8h14l-1 12H6L5 8Zm4 0V7a3 3 0 0 1 6 0v1" /> </svg>
+<span class="max-[420px]:hidden">Ajouter au panier</span><span class="min-[421px]:hidden" aria-hidden="true">Ajouter</span><span class="sr-only"> : Mixeur-blender 1,5 litre</span>
+                    </button>
+                </form>
+                        </div>
+</article>
+            <article class="carte group relative flex flex-col overflow-hidden text-noir transition duration-300 hover:-translate-y-1 hover:shadow-lg has-[h2_a:focus-visible,h3_a:focus-visible,h4_a:focus-visible]:outline-3 has-[h2_a:focus-visible,h3_a:focus-visible,h4_a:focus-visible]:outline-noir">
+    <div class="relative aspect-square overflow-hidden bg-blanc">
+        <img src="/mimar-business-front/uploads/products/01m8sgysadyzzyd91aa8ykjjgb-800.webp" alt="Bouilloire électrique 1,7 litre"
+         srcset="/mimar-business-front/uploads/products/01m8sgysadyzzyd91aa8ykjjgb-400.webp 400w, /mimar-business-front/uploads/products/01m8sgysadyzzyd91aa8ykjjgb-800.webp 800w, /mimar-business-front/uploads/products/01m8sgysadyzzyd91aa8ykjjgb-1104.webp 1104w" sizes="(min-width: 1024px) 25vw, 50vw"         width="1104" height="1280" decoding="async"
+         loading="lazy"          class="size-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+        
+        <p class="absolute left-2 top-2 rounded-full px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider shadow-sm sm:left-3 sm:top-3 sr-only">Disponible</p>
+
+            </div>
+
+    <div class="flex flex-1 flex-col gap-1 p-3 sm:p-4">
+                    <p class="line-clamp-1 text-[11px] font-medium text-ardoise wrap-anywhere">Électroménager</p>
+        
+        <h2 class="line-clamp-2 font-sans text-sm font-semibold leading-snug tracking-normal text-wrap wrap-anywhere md:text-base">
+            
+            <a href="/mimar-business-front/boutique/produit/bouilloire-electrique-17-litre" class="after:absolute after:inset-0 group-hover:text-or-fonce focus-visible:outline-0">Bouilloire électrique 1,7 litre</a>
+        </h2>
+
+        <p class="mt-auto flex flex-wrap items-baseline gap-x-2 pt-2">
+            <span class="text-lg font-extrabold tabular-nums text-noir sm:text-xl">9 500 FCFA</span>
+                    </p>
+
+                                    <form action="/mimar-business-front/panier" method="post" data-cart-form class="relative z-10 mt-2">
+                    <input type="hidden" name="_token" value="tp7dUcu2MHT5YNnV6I4AhfTBcEWX68vaf3cS8Ysm" autocomplete="off">                    <input type="hidden" name="article" value="9">
+                    <input type="hidden" name="quantite" value="1">
+                    <button type="submit" class="flex min-h-11 w-full items-center justify-center gap-2 rounded-full bg-or px-3 text-sm font-bold transition-colors hover:bg-or-soutenu">
+                        <svg class="size-6 shrink-0 size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path d="M5 8h14l-1 12H6L5 8Zm4 0V7a3 3 0 0 1 6 0v1" /> </svg>
+<span class="max-[420px]:hidden">Ajouter au panier</span><span class="min-[421px]:hidden" aria-hidden="true">Ajouter</span><span class="sr-only"> : Bouilloire électrique 1,7 litre</span>
+                    </button>
+                </form>
+                        </div>
+</article>
+    </div>
+                
+                    </section>
+    </div>
+
+    <section data-contact-band class="mt-16 border-y border-trait bg-pierre last:-mb-16 md:mt-24 md:last:-mb-24">
+    <div class="contenu flex flex-col items-center justify-between gap-5 py-8 text-center lg:flex-row lg:text-left">
+        <div class="flex min-w-0 items-center gap-4">
+            <span class="hidden size-12 shrink-0 items-center justify-center rounded-full bg-or sm:flex"><svg class="size-6 shrink-0 size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path d="M21 12a8 8 0 0 1-11.5 7.2L4 20.5l1.4-5A8 8 0 1 1 21 12Z" /> </svg>
+</span>
+            <div class="min-w-0">
+                <h2 class="text-xl md:text-2xl">Une question sur un article ?</h2>
+                <p class="mt-1 text-sm md:text-base">Appelez-nous : nous vous indiquons le magasin et le prix.</p>
+            </div>
+        </div>
+        <div class="flex w-full shrink-0 flex-col justify-center gap-3 sm:w-auto sm:flex-row">
+            <a href="https://wa.me/2250797413357?text=Bonjour%20Mimar%20Business%2C%20j%E2%80%99ai%20une%20question." class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border-2 px-6 py-2 text-center text-sm font-semibold transition duration-200 sm:text-base border-whatsapp bg-whatsapp text-noir hover:-translate-y-0.5 hover:shadow-lg" target="_blank" rel="noopener"><svg class="size-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path fill="currentColor" stroke="none" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.96L2 22l5.17-1.5A9.96 9.96 0 1 0 12.04 2Zm0 18.2a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.07.9.92-2.99-.2-.31a8.24 8.24 0 1 1 6.83 3.72Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23a7.4 7.4 0 0 1-1.38-1.71c-.14-.25-.01-.38.11-.5.11-.12.25-.29.37-.44.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.07-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.47a.9.9 0 0 0-.66.31c-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.13.17 1.75 2.67 4.24 3.75.59.25 1.05.4 1.41.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.2-.58.2-1.08.14-1.18-.06-.11-.22-.17-.47-.29Z" /> </svg>
+Écrire sur WhatsApp</a>
+            <a href="tel:+2250797413357" class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border-2 px-6 py-2 text-center text-sm font-semibold transition duration-200 sm:text-base border-or bg-blanc text-noir hover:bg-or-pale"><svg class="size-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" /> </svg>
+Appeler le +225 07 97 41 33 57</a>
+        </div>
+    </div>
+</section>
+        </main>
+
+        <footer class="mt-16 border-t-4 border-or bg-pierre md:mt-24">
+    
+    <div class="contenu grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.2fr_1fr_1fr_1.4fr]">
+        <div>
+            <img src="/mimar-business-front/images/brand/logo-384.webp" alt="Mimar Business, Votre Satisfaction Notre Priorité" width="128" height="128" loading="lazy" class="size-32">
+            <p class="mt-3 max-w-xs text-sm">Votre boutique en ligne : articles pour la maison et le quotidien, à retirer en magasin ou à recevoir chez vous.</p>
+            <ul class="mt-2">
+                                    <li><a href="tel:+2250797413357" class="inline-flex min-h-11 items-center gap-2 text-sm text-corps underline-offset-4 hover:text-noir hover:underline font-semibold"><svg class="size-6 shrink-0 size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" /> </svg>
++225 07 97 41 33 57</a></li>
+                                    <li><a href="tel:+2250502078408" class="inline-flex min-h-11 items-center gap-2 text-sm text-corps underline-offset-4 hover:text-noir hover:underline font-semibold"><svg class="size-6 shrink-0 size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" /> </svg>
++225 05 02 07 84 08</a></li>
+                                <li><a href="https://wa.me/2250797413357?text=Bonjour%20Mimar%20Business%2C%20j%E2%80%99ai%20une%20question." target="_blank" rel="noopener" class="inline-flex min-h-11 items-center gap-2 text-sm text-corps underline-offset-4 hover:text-noir hover:underline"><svg class="size-6 shrink-0 size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path fill="currentColor" stroke="none" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.96L2 22l5.17-1.5A9.96 9.96 0 1 0 12.04 2Zm0 18.2a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.07.9.92-2.99-.2-.31a8.24 8.24 0 1 1 6.83 3.72Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23a7.4 7.4 0 0 1-1.38-1.71c-.14-.25-.01-.38.11-.5.11-.12.25-.29.37-.44.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.07-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.47a.9.9 0 0 0-.66.31c-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.13.17 1.75 2.67 4.24 3.75.59.25 1.05.4 1.41.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.2-.58.2-1.08.14-1.18-.06-.11-.22-.17-.47-.29Z" /> </svg>
+Nous écrire sur WhatsApp</a></li>
+                                                                                                                                                        </ul>
+        </div>
+
+        <nav aria-labelledby="pied-boutique">
+            <h2 id="pied-boutique" class="mb-2 font-sans text-sm font-bold uppercase tracking-wider text-noir">Boutique</h2>
+            <ul>
+                <li><a href="/mimar-business-front/boutique" class="inline-flex min-h-11 items-center gap-2 text-sm text-corps underline-offset-4 hover:text-noir hover:underline">Tous les articles</a></li>
+                <li><a href="/mimar-business-front/boutique?promo=1" class="inline-flex min-h-11 items-center gap-2 text-sm text-corps underline-offset-4 hover:text-noir hover:underline">Promotions</a></li>
+                                    <li><a href="/mimar-business-front/boutique/alimentation-et-epicerie" class="inline-flex min-h-11 items-center gap-2 text-sm text-corps underline-offset-4 hover:text-noir hover:underline">Alimentation et épicerie</a></li>
+                                    <li><a href="/mimar-business-front/boutique/electromenager" class="inline-flex min-h-11 items-center gap-2 text-sm text-corps underline-offset-4 hover:text-noir hover:underline">Électroménager</a></li>
+                                    <li><a href="/mimar-business-front/boutique/cuisine-et-vaisselle" class="inline-flex min-h-11 items-center gap-2 text-sm text-corps underline-offset-4 hover:text-noir hover:underline">Cuisine et vaisselle</a></li>
+                                    <li><a href="/mimar-business-front/boutique/maison-et-decoration" class="inline-flex min-h-11 items-center gap-2 text-sm text-corps underline-offset-4 hover:text-noir hover:underline">Maison et décoration</a></li>
+                                    <li><a href="/mimar-business-front/boutique/hygiene-et-beaute" class="inline-flex min-h-11 items-center gap-2 text-sm text-corps underline-offset-4 hover:text-noir hover:underline">Hygiène et beauté</a></li>
+                                    <li><a href="/mimar-business-front/boutique/papeterie" class="inline-flex min-h-11 items-center gap-2 text-sm text-corps underline-offset-4 hover:text-noir hover:underline">Papeterie</a></li>
+                            </ul>
+        </nav>
+
+        <nav aria-labelledby="pied-infos">
+            <h2 id="pied-infos" class="mb-2 font-sans text-sm font-bold uppercase tracking-wider text-noir">Informations</h2>
+            <ul>
+                <li><a href="/mimar-business-front/mon-compte" class="inline-flex min-h-11 items-center gap-2 text-sm text-corps underline-offset-4 hover:text-noir hover:underline">Mon compte</a></li>
+                <li><a href="/mimar-business-front/panier" class="inline-flex min-h-11 items-center gap-2 text-sm text-corps underline-offset-4 hover:text-noir hover:underline">Mon panier</a></li>
+                <li><a href="/mimar-business-front/services" class="inline-flex min-h-11 items-center gap-2 text-sm text-corps underline-offset-4 hover:text-noir hover:underline">Nos services</a></li>
+                <li><a href="/mimar-business-front/a-propos" class="inline-flex min-h-11 items-center gap-2 text-sm text-corps underline-offset-4 hover:text-noir hover:underline">À propos</a></li>
+                <li><a href="/mimar-business-front/faq" class="inline-flex min-h-11 items-center gap-2 text-sm text-corps underline-offset-4 hover:text-noir hover:underline">Questions fréquentes</a></li>
+                <li><a href="/mimar-business-front/contact" class="inline-flex min-h-11 items-center gap-2 text-sm text-corps underline-offset-4 hover:text-noir hover:underline">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div>
+            <h2 class="mb-2 font-sans text-sm font-bold uppercase tracking-wider text-noir">Nos magasins</h2>
+            <ul class="space-y-3">
+                                    <li class="flex items-start gap-3 rounded-2xl bg-blanc p-3 text-sm shadow-xs">
+                        <svg class="size-6 shrink-0 mt-0.5 size-5 text-or-fonce" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Zm0-8.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z" /> </svg>
+                        <p class="min-w-0 wrap-anywhere">
+                            <span class="block font-semibold text-noir">Abidjan</span>
+                            Cocody Riviera Palmeraie, Saint-Viateur, station Total
+                        </p>
+                    </li>
+                                    <li class="flex items-start gap-3 rounded-2xl bg-blanc p-3 text-sm shadow-xs">
+                        <svg class="size-6 shrink-0 mt-0.5 size-5 text-or-fonce" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Zm0-8.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z" /> </svg>
+                        <p class="min-w-0 wrap-anywhere">
+                            <span class="block font-semibold text-noir">Bouaké</span>
+                            Adresse sur demande, appelez-nous
+                        </p>
+                    </li>
+                                    <li class="flex items-start gap-3 rounded-2xl bg-blanc p-3 text-sm shadow-xs">
+                        <svg class="size-6 shrink-0 mt-0.5 size-5 text-or-fonce" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Zm0-8.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z" /> </svg>
+                        <p class="min-w-0 wrap-anywhere">
+                            <span class="block font-semibold text-noir">San Pedro</span>
+                            Adresse sur demande, appelez-nous
+                        </p>
+                    </li>
+                            </ul>
+        </div>
+    </div>
+
+    <div class="border-t border-bordure/30">
+        <div class="contenu pb-24 pt-4 text-center text-xs text-ardoise lg:pb-6">
+            <nav aria-label="Informations légales">
+                <ul class="flex flex-wrap justify-center gap-x-6">
+                                            <li><a href="/mimar-business-front/mentions-legales" class="inline-flex min-h-11 items-center underline-offset-4 hover:underline">Mentions légales</a></li>
+                                            <li><a href="/mimar-business-front/politique-de-confidentialite" class="inline-flex min-h-11 items-center underline-offset-4 hover:underline">Confidentialité</a></li>
+                                            <li><a href="/mimar-business-front/gerer-les-cookies" class="inline-flex min-h-11 items-center underline-offset-4 hover:underline">Gérer les cookies</a></li>
+                                            <li><a href="/mimar-business-front/conditions-de-vente" class="inline-flex min-h-11 items-center underline-offset-4 hover:underline">Conditions de vente</a></li>
+                                            <li><a href="/mimar-business-front/livraison-et-retours" class="inline-flex min-h-11 items-center underline-offset-4 hover:underline">Livraison et retours</a></li>
+                                                                <li><a href="/mimar-business-front/credits-photos" class="inline-flex min-h-11 items-center underline-offset-4 hover:underline">Crédits photos</a></li>
+                                    </ul>
+            </nav>
+            <p class="mt-1">© 2026 Mimar Business. Tous droits réservés.</p>
+        </div>
+    </div>
+</footer>
+
+        
+        <dialog data-cart-drawer aria-labelledby="volet-titre" class="fixed inset-y-0 left-auto right-0 m-0 h-dvh max-h-none w-full max-w-105 bg-blanc p-0 text-corps shadow-lg backdrop:bg-noir/40 backdrop:backdrop-blur-sm open:flex open:flex-col">
+    <div class="flex items-start justify-between gap-3 border-b border-trait p-5">
+        <div class="min-w-0">
+            <h2 id="volet-titre" class="text-lg">Votre panier</h2>
+            <p data-drawer-message role="status" class="mt-0.5 text-sm text-ardoise"></p>
+        </div>
+        <form method="dialog">
+            <button type="submit" class="inline-flex size-11 items-center justify-center rounded-xl hover:bg-brume">
+                <svg class="size-6 shrink-0 size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+     <path d="M6 6l12 12M18 6 6 18" /> </svg>
+<span class="sr-only">Fermer le panier</span>
+            </button>
+        </form>
+    </div>
+    <div data-drawer-content class="flex min-h-0 flex-1 flex-col"></div>
+</dialog>
+
+        
+        
+            </body>
+</html>

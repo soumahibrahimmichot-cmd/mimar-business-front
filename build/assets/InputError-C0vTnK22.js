@@ -1,0 +1,1 @@
+import{B as e,E as t,P as n,h as r,u as i,v as a}from"./app-VhVTBNK7.js";var o=[`data-erreur`],s={class:`text-sm text-erreur`},c={__name:`InputError`,props:{message:{type:String}},setup(c){return(l,u)=>n((t(),a(`div`,{"data-erreur":c.message?``:void 0},[r(`p`,s,e(c.message),1)],8,o)),[[i,c.message]])}};export{c as t};
